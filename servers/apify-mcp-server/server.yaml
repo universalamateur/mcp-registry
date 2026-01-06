@@ -19,7 +19,7 @@ about:
 source:
   project: https://github.com/apify/actors-mcp-server
   branch: master
-  commit: 02343edab4a368af0ec60a1d0d5a6b90feeaf2a1
+  commit: 5317958826b2c952c91e3baab1ee98fc30e3cc7f
 config:
   description: Configure the Apify MCP Server
   secrets:
