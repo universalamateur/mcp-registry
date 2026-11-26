@@ -1,5 +1,9 @@
 # 🐳 Official Docker MCP Registry
 
+![Project logo](./logo.png)
+
+[Lead repository on GitHub](https://github.com/universalamateur/mcp-registry)
+
 Welcome to the Official Docker MCP (Model Context Protocol) Registry! This repository serves as a curated catalog of MCP servers that can be easily discovered, deployed, and integrated with any MCP Client and compatible with Docker tooling. 
 
 Entries in this catalog will be available at: 
