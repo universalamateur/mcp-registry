@@ -7,11 +7,11 @@ On 6 January 2026, I submitted my [Reclaim MCP Server](https://github.com/univer
 I keep this fork so you can see exactly what I proposed. The two files are on the submission branch, separate from `main`.
 
 - [server.yaml](https://github.com/universalamateur/mcp-registry/blob/28a03b3c9a1470deb16e77a200cc8c0c28d7e990/servers/reclaim-mcp-server/server.yaml) identifies the container image and the source commit I used.
-- [tools.json](https://github.com/universalamateur/mcp-registry/blob/28a03b3c9a1470deb16e77a200cc8c0c28d7e990/servers/reclaim-mcp-server/tools.json) lists 32 tools in the standard profile, including checking calendar availability, starting a focus session and getting a weekly summary.
+- [tools.json](https://github.com/universalamateur/mcp-registry/blob/28a03b3c9a1470deb16e77a200cc8c0c28d7e990/servers/reclaim-mcp-server/tools.json) lists the 32 tools available in the standard profile at the time of submission, including checking calendar availability, starting a focus session and getting a weekly summary.
 
 ## Using the server today
 
-For installation and setup, see the [maintained server README](https://github.com/universalamateur/reclaim-mcp-server#readme). I also registered [version 0.11.0 in the MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.universalamateur%2Freclaim-mcp-server/versions/0.11.0). That listing is independent of the Docker submission.
+For installation and setup, see [Try it locally](https://github.com/universalamateur/reclaim-mcp-server#try-it-locally) in the maintained server’s README. I also registered [version 0.11.0 in the MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.universalamateur%2Freclaim-mcp-server/versions/0.11.0). That listing is independent of the Docker submission.
 
 ## Attribution
 
